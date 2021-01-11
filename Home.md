@@ -1,13 +1,13 @@
-# Área de Ingeniería en Computadores
+## Área de Ingeniería en Computadores
 
-# Algoritmos y Estructuras de Datos I (CE 1103)
+## Algoritmos y Estructuras de Datos I (CE 1103)
 Segundo Semestre
 
-# Proyecto III - Circuit Designer 
+## Proyecto III - Circuit Designer 
 
-# Profesor: Isaac Ramírez Herrera
+## Profesor: Isaac Ramírez Herrera
 
-# Estudiantes:
+## Estudiantes:
 Juan Peña Rostrán
 
 Max Garro Mora
