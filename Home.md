@@ -3,7 +3,7 @@
 ![](https://asedp.cr/wp-content/uploads/2020/07/logo-TEC.jpg)
 
 ## Algoritmos y Estructuras de Datos I (CE 1103)
-Segundo Semestre
+Segundo Semestre - 2020/2021
 
 ## Proyecto III - Circuit Designer 
 
