@@ -1,6 +1,6 @@
 ## Área de Ingeniería en Computadores
 
-![](https://lh3.googleusercontent.com/proxy/mXOYNWC5Lvo0B-2_qKFNr_DhhljpRVil_zkoT9uBxKm7fK1elTXHC28cB9EQ45ImUaAffepQKuhwBu5whbJ4Y_GXSBvpuGRMDcpwEYKr)
+![](https://asedp.cr/wp-content/uploads/2020/07/logo-TEC.jpg)
 
 ## Algoritmos y Estructuras de Datos I (CE 1103)
 Segundo Semestre
