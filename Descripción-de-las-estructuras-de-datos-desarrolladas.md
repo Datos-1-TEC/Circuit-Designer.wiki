@@ -1,3 +1,3 @@
-# Lista simplemente enlazada
+## Lista simplemente enlazada
 Se implementan los métodos: `append(data)` para agregar los nodos al final de la lista; `insert(data)` para agregar nodos al inicio de la lista; `index(i)` para buscar el nodo en la posición i de la lista, `clear()` para vaciar toda la lista y `delete(data)` para eliminar un dato específico en la lista. 
 Esta estructura de datos permite agregar un set de objetos importantes en el programa, por ejemplo, las resistencias en el circuito eléctrico creado que posteriormente son utilizadas para ordenar sus nombres en orden descendente y ascendente y mostrarlas cuando un usuario así lo desee desde el modo simulación del programa.
