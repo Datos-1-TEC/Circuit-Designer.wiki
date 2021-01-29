@@ -1,1 +1,1 @@
-![](https://github.com/Datos-1-TEC/Circuit-Designer/blob/main/img/Proyecto%203%20-%20Circuit%20designer%20-%20CE1103.png)
+ 
