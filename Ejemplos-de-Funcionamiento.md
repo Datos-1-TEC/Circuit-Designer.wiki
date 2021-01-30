@@ -11,6 +11,12 @@ Para acceder al modo exportación se debe dirigir al menu del sistema y dar clic
 
 ![](https://github.com/Datos-1-TEC/Circuit-Designer/blob/main/img/4.jpg)
 
+Para acceder al modo importación se debe dirigir al menu del sistema y dar click en el boton Importar Netlist, en este modo se permite que el usuario navegue en sus archivos y seleccione el archivo que quiere importar. El sistema se encarga de leer el archivo y crea en la interfaz gráfica los componentes electricos, y en un pop up aparecen las connexiones entre los componentes, el usuario debe conectarlos manualmente usando click derecho y guiandose con la información que se muestra en el pop up.
+
+
+![](https://github.com/Datos-1-TEC/Circuit-Designer/blob/main/img/5.jpg)
+
+
 
 
 
