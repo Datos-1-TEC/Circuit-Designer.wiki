@@ -7,6 +7,10 @@ En este modo se permite también obtener el camino más largo y más corto de do
 
 ![](https://github.com/Datos-1-TEC/Circuit-Designer/blob/main/img/3.jpg)
 
+Para acceder al modo exportación se debe dirigir al menu del sistema y dar click en el botón Exportar Netlist, en este modo se crea una representación del circuito en forma escrita, con los valores de cada componente y el nombre de cada componente. Al crear el archivo se muestra al usuario que el Netlist ha sido creado satisfactoriamente 
+
+![](https://github.com/Datos-1-TEC/Circuit-Designer/blob/main/img/4.jpg)
+
 
 
 
