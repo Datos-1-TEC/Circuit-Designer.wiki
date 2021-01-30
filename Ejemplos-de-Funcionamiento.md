@@ -2,4 +2,11 @@ En el modo diseño se permite crear fuentes de voltaje y resistencias, a estos e
 
 ![](https://github.com/Datos-1-TEC/Circuit-Designer/blob/main/img/1.jpg)
 
+En el modo simulación se permite obtener la información del cable, la información del cable se obtiene pasando el mouse por encima del cable. Al estar en modo simulación los cables cambian de color a verde para dar a conocer al usuario que el sistema se encuentra simulando y procesando el circuito
+En este modo se permite también obtener el camino más largo y más corto de dos nodos del circuito 
+
+![](https://github.com/Datos-1-TEC/Circuit-Designer/blob/main/img/3.jpg)
+
+
+
 
