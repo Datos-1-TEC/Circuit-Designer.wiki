@@ -1,1 +1,8 @@
-...
+Insertion sort (Descendente)
+Este algoritmo de ordenamiento consiste en separar los elementos en dos, una parte parcialmente ordenada y otra sin ordenar. Los valores de la parte sin ordenar se comparan uno por uno con la parte ordenada y se procede a colocarlo en la posición donde corresponde. De forma más específica, el elemento de la lista sin ordenar (lo llamaremos A), se compara primero con el mayor elemento de la lista ordenada (lo llamaremos B), si A es mayor que B, se coloca al final de la lista, conviertiendose en el nuevo elemento de mayor valor, pero si A < B, entonces se procede a comparar A con el segundo elemento de mayor valor. Esto se repite hasta que se encuentre un valor en el que A sea mayor, o hasta que se acaben los elementos de la lista ordenada. Este algoritmo fue utilizado para mostrar la lista de resistencias en orden descendente.
+
+Quick sort (Ascendente)
+El algoritmo de ordenamiento usa las bases de divide y vencerás. Primero se divide el arreglo en partes usando un pivote como punto de división. Los elementos menores que el pivote van a su izquierda y los elementos mayores a la derecha. Estas subpartes se vuelven a dividir utilizando un nuevo pivote, esto se puede realizar pasando la subparte nuevamente por el algoritmo. El último paso es combinar. El algoritmo fue utlizado para mostrar la lista de resistencias de manera ascendente.
+
+Dijkstra
+El algoritmo de dijkstra permite encontrar el camino de menor peso entre dos vertices cualesquiera de un grafo. 
