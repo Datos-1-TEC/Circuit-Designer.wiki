@@ -6,4 +6,5 @@ Se implementan los métodos: `append(data)` para agregar los nodos al final de l
 Esta estructura de datos no lineal que se utiliza para modelar situaciones de la vida real en diversos ámbitos desde sociología hasta ingeniería eléctrica.
 Consta de un conjunto de vértices V y un conjunto de aristas A, donde cada arista une un vértice con otro. Formalmente un  grafo G = {V, A}, donde cada arista es un par de elementos (vi, vj) que representan los vértices que une.
 En este proyecto se solicitó implementar un grafo para representar un circuito eléctrico diseñado desde una _UI_, por lo cual se crearon las clases:
-Nodo: 
+`Node`: objeto que representa un vértice del grafo
+`Graph`: objeto que representa un grafo obtenido de un circuito eléctrico pasivo
